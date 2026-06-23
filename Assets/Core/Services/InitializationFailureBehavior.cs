@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Assets.Core.Services
+﻿namespace Assets.Core.Services
 {
     public enum InitializationFailureBehavior
     {

@@ -1,14 +1,20 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Assets.Core.Services
 {
-    public class ServiceInitializationResult
+    public sealed class ServiceInitializationResult
     {
-        public Type ServiceType { get; }
+        public ServiceDescriptor Descriptor { get; }
         public bool WasSuccessful { get; }
         public TimeSpan InitializationDuration { get; }
         public Exception Exception { get; }
+
+        public ServiceInitializationResult(ServiceDescriptor descriptor, bool wasSuccessful, TimeSpan initializationDuration, Exception exception = null)
+        {
+            Descriptor = descriptor;
+            WasSuccessful = wasSuccessful;
+            InitializationDuration = initializationDuration;
+            Exception = exception;
+        }
     }
 }

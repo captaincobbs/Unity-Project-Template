@@ -4,9 +4,16 @@ using Assets.Core.Services;
 
 namespace Assets.Core.Attributes
 {
-    [AttributeUsage(AttributeTargets.Class, Inherited = true, AllowMultiple = false)]
-    public class RegisterServiceAttribute : Attribute
+    [AttributeUsage(AttributeTargets.Class)]
+    public sealed class RegisterServiceAttribute : Attribute
     {
-        public RegisterServiceAttribute(InitializationFailureBehavior failureBehavior = InitializationFailureBehavior.StopInitialization) { }
+        public Type ServiceType { get; }
+        public InitializationFailureBehavior FailureBehavior { get; }
+
+        public RegisterServiceAttribute(Type interfaceType, InitializationFailureBehavior failureBehavior = InitializationFailureBehavior.StopInitialization)
+        {
+            ServiceType = interfaceType;
+            FailureBehavior = failureBehavior;
+        }
     }
 }
