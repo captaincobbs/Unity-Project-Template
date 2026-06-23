@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Assets.Core.Modules
+﻿namespace Assets.Core.Modules
 {
     /// <summary>Responsible for discovering, loading, and managing content modules.
     /// Also handles dependencies, loading module code + assets, and load order.

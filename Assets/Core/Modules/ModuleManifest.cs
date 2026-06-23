@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Assets.Core.Modules
+﻿namespace Assets.Core.Modules
 {
     /// <summary>Data class representing the raw metadata of a single module version</summary>
     public class ModuleManifest
