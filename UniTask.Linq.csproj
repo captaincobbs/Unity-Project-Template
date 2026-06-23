@@ -54,8 +54,8 @@
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\ToArray.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Average.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\GroupBy.cs" />
-    <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\ToObservable.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Buffer.cs" />
+    <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\ToObservable.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\SequenceEqual.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Repeat.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Count.cs" />
@@ -77,8 +77,8 @@
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Select.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\ForEach.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Reverse.cs" />
-    <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Contains.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Range.cs" />
+    <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Contains.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Queue.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\Join.cs" />
     <Compile Include="Assets\Plugins\UniTask\Runtime\Linq\All.cs" />
